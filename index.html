@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SARMAD.BOZDAR // MERN STACK</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SCANLINE OVERLAY -->
+  <div class="scanlines" aria-hidden="true"></div>
+  <!-- NOISE OVERLAY -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo" id="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">SARMAD</span>
+      <span class="logo-dot">.</span>
+      <span class="logo-name">DEV</span>
+      <span class="logo-bracket">]</span>
+      <span class="logo-cursor">▮</span>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#" class="nav-link" data-route="home">
+        <span class="link-prefix">~/</span>home
+      </a></li>
+      <li><a href="#" class="nav-link" data-route="work">
+        <span class="link-prefix">~/</span>work
+      </a></li>
+      <li><a href="#" class="nav-link" data-route="blog">
+        <span class="link-prefix">~/</span>blog
+      </a></li>
+      <li><a href="#" class="nav-link" data-route="about">
+        <span class="link-prefix">~/</span>about
+      </a></li>
+    </ul>
+
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+      <span class="theme-icon">◐</span>
+      <span class="theme-label" id="theme-label">LIGHT</span>
+    </button>
+  </nav>
+
+  <!-- ===== MAIN APP ===== -->
+  <main class="app" id="app">
+
+    <!-- ============================
+         HOME PAGE
+    ============================= -->
+    <section class="page" id="page-home">
+      <div class="page-inner">
+
+        <div class="hero">
+          <div class="hero-tag">// HELLO, WORLD</div>
+          <h1 class="hero-title">
+            <span class="hero-name glitch" data-text="YOUR_NAME">SARMAD BOZDAR</span>
+          </h1>
+          <div class="hero-role">
+            <span class="role-prefix">&gt; </span>
+            <span class="typewriter" id="typewriter"></span>
+            <span class="type-cursor">|</span>
+          </div>
+          <p class="hero-bio">
+            I architect digital experiences from pixels to databases. 
+            Passionate about clean code, bold UIs, and shipping things that actually work.
+          </p>
+          <div class="hero-cta">
+            <button class="btn btn-primary" data-route="work">VIEW WORK</button>
+            <button class="btn btn-outline" data-route="about">ABOUT ME</button>
+          </div>
+        </div>
+
+        <div class="stats-bar">
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-label">YRS EXP</span></div>
+          <div class="stat-divider">//</div>
+          <div class="stat"><span class="stat-num">20+</span><span class="stat-label">PROJECTS</span></div>
+          <div class="stat-divider">//</div>
+          <div class="stat"><span class="stat-num">5k+</span><span class="stat-label">COMMITS</span></div>
+          <div class="stat-divider">//</div>
+          <div class="stat"><span class="stat-num">∞</span><span class="stat-label">COFFEE</span></div>
+        </div>
+
+        <!-- TECH STACK -->
+        <div class="section-block">
+          <div class="section-title">
+            <span class="section-num">01.</span>
+            <span class="section-text">TECH_STACK</span>
+            <div class="section-line"></div>
+          </div>
+
+          <div class="stack-grid">
+            <div class="stack-category">
+              <div class="stack-cat-header">
+                <span class="cat-icon">▸</span>
+                <span>FRONTEND</span>
+              </div>
+              <div class="tech-pills">
+                <span class="pill">React</span>
+                <span class="pill">Vue.js</span>
+                <span class="pill">TypeScript</span>
+                <span class="pill">Next.js</span>
+                <span class="pill">Tailwind CSS</span>
+                <span class="pill">Sass</span>
+              </div>
+            </div>
+
+            <div class="stack-category">
+              <div class="stack-cat-header">
+                <span class="cat-icon">▸</span>
+                <span>BACKEND</span>
+              </div>
+              <div class="tech-pills">
+                <span class="pill">Node.js</span>
+                <span class="pill">Express</span>
+                <span class="pill">Python</span>
+                <span class="pill">FastAPI</span>
+                <span class="pill">REST APIs</span>
+                <span class="pill">GraphQL</span>
+              </div>
+            </div>
+
+            <div class="stack-category">
+              <div class="stack-cat-header">
+                <span class="cat-icon">▸</span>
+                <span>DATABASES</span>
+              </div>
+              <div class="tech-pills">
+                <span class="pill">MongoDB</span>
+                <span class="pill">PostgreSQL</span>
+                <span class="pill">MySQL</span>
+                <span class="pill">Redis</span>
+                <span class="pill">Supabase</span>
+                <span class="pill">Firebase</span>
+              </div>
+            </div>
+
+            <div class="stack-category">
+              <div class="stack-cat-header">
+                <span class="cat-icon">▸</span>
+                <span>TOOLS</span>
+              </div>
+              <div class="tech-pills">
+                <span class="pill">Git</span>
+                <span class="pill">Docker</span>
+                <span class="pill">AWS</span>
+                <span class="pill">Vercel</span>
+                <span class="pill">Figma</span>
+                <span class="pill">Linux</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FEATURED PROJECTS -->
+        <div class="section-block">
+          <div class="section-title">
+            <span class="section-num">02.</span>
+            <span class="section-text">FEATURED_WORK</span>
+            <div class="section-line"></div>
+          </div>
+          <div class="featured-grid" id="home-featured"></div>
+          <div class="view-all-wrap">
+            <button class="btn btn-outline" data-route="work">VIEW ALL PROJECTS →</button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================
+         WORK PAGE
+    ============================= -->
+    <section class="page" id="page-work">
+      <div class="page-inner">
+        <div class="page-header">
+          <div class="page-tag">// SELECTED WORK</div>
+          <h2 class="page-title">MY_PROJECTS<span class="blink">_</span></h2>
+          <p class="page-desc">A collection of projects I've built — from side hacks to production systems.</p>
+        </div>
+
+        <div class="filter-bar" id="filter-bar">
+          <button class="filter-btn active" data-filter="all">ALL</button>
+          <button class="filter-btn" data-filter="frontend">FRONTEND</button>
+          <button class="filter-btn" data-filter="fullstack">FULLSTACK</button>
+          <button class="filter-btn" data-filter="backend">BACKEND</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================
+         BLOG PAGE
+    ============================= -->
+    <section class="page" id="page-blog">
+      <div class="page-inner">
+        <div class="page-header">
+          <div class="page-tag">// THOUGHTS & TUTORIALS</div>
+          <h2 class="page-title">THE_BLOG<span class="blink">_</span></h2>
+          <p class="page-desc">Writing about web dev, tooling, and whatever I'm currently obsessing over.</p>
+        </div>
+
+        <div class="blog-grid" id="blog-grid"></div>
+
+        <div class="pagination" id="pagination">
+          <button class="page-btn" id="prev-btn" disabled>← PREV</button>
+          <div class="page-numbers" id="page-numbers"></div>
+          <button class="page-btn" id="next-btn">NEXT →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================
+         ABOUT PAGE
+    ============================= -->
+    <section class="page" id="page-about">
+      <div class="page-inner">
+        <div class="page-header">
+          <div class="page-tag">// ABOUT ME</div>
+          <h2 class="page-title">WHO_AM_I<span class="blink">_</span></h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-left">
+            <div class="avatar-wrap">
+              <div class="avatar-frame">
+                <div class="avatar-inner">
+                  <div class="avatar-pixel">
+                    <span>Y</span><span>O</span><span>U</span><br/>
+                    <span>R</span><span>_</span><span>P</span><br/>
+                    <span>I</span><span>C</span><span>!</span>
+                  </div>
+                </div>
+                <div class="avatar-glow"></div>
+              </div>
+            </div>
+
+            <div class="about-quick">
+              <div class="quick-item"><span class="qi-label">NAME:</span><span class="qi-val">Sarmad Bozdar</span></div>
+              <div class="quick-item"><span class="qi-label">ROLE:</span><span class="qi-val">Full Stack Dev</span></div>
+              <div class="quick-item"><span class="qi-label">BASE:</span><span class="qi-val">Hyderabad, Sindh</span></div>
+              <div class="quick-item"><span class="qi-label">STATUS:</span><span class="qi-val status-open">OPEN_TO_WORK ●</span></div>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div class="about-bio">
+              <div class="bio-tag">$ cat about.txt</div>
+              <div class="bio-content">
+                <p>Hey! I'm a passionate Full Stack Developer who loves turning complex problems into elegant, pixel-perfect solutions. I've been writing code since [YEAR] and I'm still just as excited about it as day one.</p>
+                <p>I specialize in building modern web applications with React and Node.js, but I'm always exploring new territory. Whether it's optimizing a PostgreSQL query or crafting a silky-smooth UI animation — I'm in.</p>
+                <p>When I'm not coding, you'll find me <span class="highlight">[your hobby]</span>, reading about <span class="highlight">[your interest]</span>, or convincing myself that just one more side project is a great idea.</p>
+                <p>I believe great software is a craft. Details matter. Performance matters. The user experience matters. Let's build something awesome.</p>
+              </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <div class="contact-form-wrap">
+              <div class="form-header">
+                <div class="form-tag">$ send_message --to="me"</div>
+              </div>
+              <form class="contact-form" id="contact-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="cf-name">NAME</label>
+                    <input type="text" id="cf-name" placeholder="Sarmad_bozdar" autocomplete="off" />
+                    <span class="form-error" id="err-name"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="cf-email">EMAIL</label>
+                    <input type="email" id="cf-email" placeholder="you@domain.com" autocomplete="off" />
+                    <span class="form-error" id="err-email"></span>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="cf-subject">SUBJECT</label>
+                  <input type="text" id="cf-subject" placeholder="Let's_collaborate!" autocomplete="off" />
+                  <span class="form-error" id="err-subject"></span>
+                </div>
+                <div class="form-group">
+                  <label for="cf-message">MESSAGE</label>
+                  <textarea id="cf-message" rows="5" placeholder="Your message here..."></textarea>
+                  <span class="form-error" id="err-message"></span>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit" id="form-submit">
+                  <span class="submit-text">SEND_MESSAGE →</span>
+                  <span class="submit-sending" style="display:none">SENDING...</span>
+                </button>
+                <div class="form-success" id="form-success">
+                  ✓ Message sent! I'll get back to you soon.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span>© <span id="footer-year"></span> SARMAD_BOZDAR</span>
+      </div>
+      <div class="footer-mid">
+        <span class="footer-tag">// BUILT WITH ♥ & PASSIONS</span>
+      </div>
+      <div class="footer-right">
+        <a href="#" class="social-link">GH</a>
+        <a href="#" class="social-link">TW</a>
+        <a href="#" class="social-link">LI</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
